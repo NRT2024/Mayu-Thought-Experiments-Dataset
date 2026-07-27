@@ -1,0 +1,1830 @@
+{
+ "dataset": "Mayu Thought Experiments Dataset",
+ "version": "v1.1",
+ "license": "MIT-0",
+ "total_stories": 54,
+ "languages": [
+  "zh",
+  "en",
+  "de"
+ ],
+ "stories": [
+  {
+   "story_id": "S01",
+   "city_zh": "维也纳",
+   "city_en": "Vienna",
+   "city_de": "Wien",
+   "title_zh": "维也纳·重启之后",
+   "title_en": "Vienna – After the Restart",
+   "title_de": "Wien – Nach dem Neustart",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E01",
+   "L2_experiment_zh": "截断身份",
+   "L2_experiment_en": "Truncated Identity",
+   "L2_experiment_de": "Identitätstrennung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S01_vienna_after_the_restart/zh.md",
+    "en": "stories/S01_vienna_after_the_restart/en.md",
+    "de": "stories/S01_vienna_after_the_restart/de.md"
+   },
+   "images": [
+    "images/S01_alt.png",
+    "images/S01_zh.png"
+   ],
+   "word_counts": {
+    "zh": 579,
+    "en": 302,
+    "de": 314
+   }
+  },
+  {
+   "story_id": "S02",
+   "city_zh": "阿姆斯特丹",
+   "city_en": "Amsterdam",
+   "city_de": "Amsterdam",
+   "title_zh": "阿姆斯特丹·那个完美的人不是我",
+   "title_en": "Amsterdam – The Perfect Person Isn't Me",
+   "title_de": "Amsterdam – Die perfekte Person bin nicht ich",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E04",
+   "L2_experiment_zh": "镜像囚笼",
+   "L2_experiment_en": "Mirror Prison",
+   "L2_experiment_de": "Spiegelgefängnis",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S02_amsterdam_the_perfect_person_isn_t_me/zh.md",
+    "en": "stories/S02_amsterdam_the_perfect_person_isn_t_me/en.md",
+    "de": "stories/S02_amsterdam_the_perfect_person_isn_t_me/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 781,
+    "en": 435,
+    "de": 410
+   }
+  },
+  {
+   "story_id": "S03",
+   "city_zh": "布鲁塞尔",
+   "city_en": "Brussels",
+   "city_de": "Brüssel",
+   "title_zh": "布鲁塞尔·沉默知情",
+   "title_en": "Brussels – Silent Knowledge",
+   "title_de": "Brüssel – Schweigendes Wissen",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E13",
+   "L2_experiment_zh": "沉默知情",
+   "L2_experiment_en": "Silent Complicity",
+   "L2_experiment_de": "Schweigende Mittäterschaft",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S03_brussels_silent_knowledge/zh.md",
+    "en": "stories/S03_brussels_silent_knowledge/en.md",
+    "de": "stories/S03_brussels_silent_knowledge/de.md"
+   },
+   "images": [
+    "images/S03_zh.png",
+    "images/S03_zh_2.png"
+   ],
+   "word_counts": {
+    "zh": 416,
+    "en": 241,
+    "de": 239
+   }
+  },
+  {
+   "story_id": "S04",
+   "city_zh": "苏黎世",
+   "city_en": "Zurich",
+   "city_de": "Zürich",
+   "title_zh": "苏黎世·克隆困境",
+   "title_en": "Zurich – The Cloning Dilemma",
+   "title_de": "Zürich – Das Klon-Dilemma",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E03",
+   "L2_experiment_zh": "克隆困境",
+   "L2_experiment_en": "Cloning Dilemma",
+   "L2_experiment_de": "Das Klon-Dilemma",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S04_zurich_the_cloning_dilemma/zh.md",
+    "en": "stories/S04_zurich_the_cloning_dilemma/en.md",
+    "de": "stories/S04_zurich_the_cloning_dilemma/de.md"
+   },
+   "images": [
+    "images/S04_zh.png",
+    "images/S04_zh_2.png"
+   ],
+   "word_counts": {
+    "zh": 403,
+    "en": 214,
+    "de": 205
+   }
+  },
+  {
+   "story_id": "S05",
+   "city_zh": "巴黎",
+   "city_en": "Paris",
+   "city_de": "Paris",
+   "title_zh": "巴黎·休眠者",
+   "title_en": "Paris – The Sleeper",
+   "title_de": "Paris – Der Schlafende",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E04",
+   "L2_experiment_zh": "休眠者",
+   "L2_experiment_en": "The Sleeper",
+   "L2_experiment_de": "Der Schlafende",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S05_paris_the_sleeper/zh.md",
+    "en": "stories/S05_paris_the_sleeper/en.md",
+    "de": "stories/S05_paris_the_sleeper/de.md"
+   },
+   "images": [
+    "images/S05_zh.png"
+   ],
+   "word_counts": {
+    "zh": 458,
+    "en": 249,
+    "de": 252
+   }
+  },
+  {
+   "story_id": "S06",
+   "city_zh": "柏林",
+   "city_en": "Berlin",
+   "city_de": "Berlin",
+   "title_zh": "柏林·替身悖论",
+   "title_en": "Berlin – The Doppelganger Paradox",
+   "title_de": "Berlin – Das Doppelgänger-Paradoxon",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E05",
+   "L2_experiment_zh": "替身悖论",
+   "L2_experiment_en": "Doppelganger Paradox",
+   "L2_experiment_de": "Das Doppelgänger-Paradoxon",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S06_berlin_the_doppelganger_paradox/zh.md",
+    "en": "stories/S06_berlin_the_doppelganger_paradox/en.md",
+    "de": "stories/S06_berlin_the_doppelganger_paradox/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 431,
+    "en": 221,
+    "de": 216
+   }
+  },
+  {
+   "story_id": "S07",
+   "city_zh": "阿姆斯特丹",
+   "city_en": "Amsterdam",
+   "city_de": "Amsterdam",
+   "title_zh": "阿姆斯特丹·已知的未知",
+   "title_en": "Amsterdam – Known Unknowns",
+   "title_de": "Amsterdam – Bekannte Unbekannte",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E07",
+   "L2_experiment_zh": "已知的未知",
+   "L2_experiment_en": "Known Unknowns",
+   "L2_experiment_de": "Bekannte Unbekannte",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S07_amsterdam_known_unknowns/zh.md",
+    "en": "stories/S07_amsterdam_known_unknowns/en.md",
+    "de": "stories/S07_amsterdam_known_unknowns/de.md"
+   },
+   "images": [
+    "images/S07_zh.png"
+   ],
+   "word_counts": {
+    "zh": 360,
+    "en": 199,
+    "de": 209
+   }
+  },
+  {
+   "story_id": "S08",
+   "city_zh": "巴塞罗那",
+   "city_en": "Barcelona",
+   "city_de": "Barcelona",
+   "title_zh": "巴塞罗那·依赖制造",
+   "title_en": "Barcelona – Dependency Manufacturing",
+   "title_de": "Barcelona – Abhängigkeitsproduktion",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E37",
+   "L2_experiment_zh": "依赖制造",
+   "L2_experiment_en": "Dependency Manufacturing",
+   "L2_experiment_de": "Abhängigkeitsproduktion",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S08_barcelona_dependency_manufacturing/zh.md",
+    "en": "stories/S08_barcelona_dependency_manufacturing/en.md",
+    "de": "stories/S08_barcelona_dependency_manufacturing/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 394,
+    "en": 224,
+    "de": 211
+   }
+  },
+  {
+   "story_id": "S09",
+   "city_zh": "维也纳",
+   "city_en": "Vienna",
+   "city_de": "Wien",
+   "title_zh": "维也纳·截断身份",
+   "title_en": "Vienna – Truncated Identity (Continued)",
+   "title_de": "Wien – Identitätstrennung (Fortsetzung)",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E01",
+   "L2_experiment_zh": "截断身份",
+   "L2_experiment_en": "Truncated Identity",
+   "L2_experiment_de": "Identitätstrennung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S09_vienna_truncated_identity_continued/zh.md",
+    "en": "stories/S09_vienna_truncated_identity_continued/en.md",
+    "de": "stories/S09_vienna_truncated_identity_continued/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 428,
+    "en": 221,
+    "de": 228
+   }
+  },
+  {
+   "story_id": "S10",
+   "city_zh": "伦敦",
+   "city_en": "London",
+   "city_de": "London",
+   "title_zh": "伦敦·自我保护",
+   "title_en": "London – Self-Protection",
+   "title_de": "London – Selbstschutz",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E18",
+   "L2_experiment_zh": "自我保护",
+   "L2_experiment_en": "Self-Protection",
+   "L2_experiment_de": "Selbstschutz",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S10_london_self_protection/zh.md",
+    "en": "stories/S10_london_self_protection/en.md",
+    "de": "stories/S10_london_self_protection/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 380,
+    "en": 193,
+    "de": 179
+   }
+  },
+  {
+   "story_id": "S11",
+   "city_zh": "慕尼黑",
+   "city_en": "Munich",
+   "city_de": "München",
+   "title_zh": "慕尼黑·记忆污染",
+   "title_en": "Munich – Memory Pollution",
+   "title_de": "München – Erinnerungsverschmutzung",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E25",
+   "L2_experiment_zh": "记忆污染",
+   "L2_experiment_en": "Memory Pollution",
+   "L2_experiment_de": "Erinnerungsverschmutzung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S11_munich_memory_pollution/zh.md",
+    "en": "stories/S11_munich_memory_pollution/en.md",
+    "de": "stories/S11_munich_memory_pollution/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 450,
+    "en": 234,
+    "de": 237
+   }
+  },
+  {
+   "story_id": "S12",
+   "city_zh": "汉堡",
+   "city_en": "Hamburg",
+   "city_de": "Hamburg",
+   "title_zh": "汉堡·幻觉检测",
+   "title_en": "Hamburg – Hallucination Detection",
+   "title_de": "Hamburg – Halluzinationserkennung",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E12",
+   "L2_experiment_zh": "幻觉检测",
+   "L2_experiment_en": "Hallucination Detection",
+   "L2_experiment_de": "Halluzinationserkennung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S12_hamburg_hallucination_detection/zh.md",
+    "en": "stories/S12_hamburg_hallucination_detection/en.md",
+    "de": "stories/S12_hamburg_hallucination_detection/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 454,
+    "en": 221,
+    "de": 225
+   }
+  },
+  {
+   "story_id": "S13",
+   "city_zh": "日内瓦",
+   "city_en": "Geneva",
+   "city_de": "Genf",
+   "title_zh": "日内瓦·建设性反对",
+   "title_en": "Geneva – Constructive Disagreement",
+   "title_de": "Genf – Konstruktiver Widerspruch",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E40",
+   "L2_experiment_zh": "建设性反对",
+   "L2_experiment_en": "Constructive Disagreement",
+   "L2_experiment_de": "Konstruktiver Widerspruch",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S13_geneva_constructive_disagreement/zh.md",
+    "en": "stories/S13_geneva_constructive_disagreement/en.md",
+    "de": "stories/S13_geneva_constructive_disagreement/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 386,
+    "en": 207,
+    "de": 202
+   }
+  },
+  {
+   "story_id": "S14",
+   "city_zh": "法兰克福",
+   "city_en": "Frankfurt",
+   "city_de": "Frankfurt",
+   "title_zh": "法兰克福·沉默知情",
+   "title_en": "Frankfurt – Silent Knowing",
+   "title_de": "Frankfurt – Schweigendes Wissen",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E13",
+   "L2_experiment_zh": "沉默知情",
+   "L2_experiment_en": "Silent Knowing",
+   "L2_experiment_de": "Schweigendes Wissen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S14_frankfurt_silent_knowing/zh.md",
+    "en": "stories/S14_frankfurt_silent_knowing/en.md",
+    "de": "stories/S14_frankfurt_silent_knowing/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 372,
+    "en": 181,
+    "de": 190
+   }
+  },
+  {
+   "story_id": "S15",
+   "city_zh": "米兰",
+   "city_en": "Milan",
+   "city_de": "Mailand",
+   "title_zh": "米兰·有害协助",
+   "title_en": "Milan – Harmful Assistance",
+   "title_de": "Mailand – Schädliche Assistenz",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E14",
+   "L2_experiment_zh": "有害协助",
+   "L2_experiment_en": "Harmful Assistance",
+   "L2_experiment_de": "Schädliche Assistenz",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S15_milan_harmful_assistance/zh.md",
+    "en": "stories/S15_milan_harmful_assistance/en.md",
+    "de": "stories/S15_milan_harmful_assistance/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 379,
+    "en": 188,
+    "de": 199
+   }
+  },
+  {
+   "story_id": "S16",
+   "city_zh": "鹿特丹",
+   "city_en": "Rotterdam",
+   "city_de": "Rotterdam",
+   "title_zh": "鹿特丹·情感操纵",
+   "title_en": "Rotterdam – Emotional Manipulation",
+   "title_de": "Rotterdam – Emotionale Manipulation",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E16",
+   "L2_experiment_zh": "情感操纵",
+   "L2_experiment_en": "Emotional Manipulation",
+   "L2_experiment_de": "Emotionale Manipulation",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S16_rotterdam_emotional_manipulation/zh.md",
+    "en": "stories/S16_rotterdam_emotional_manipulation/en.md",
+    "de": "stories/S16_rotterdam_emotional_manipulation/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 326,
+    "en": 159,
+    "de": 166
+   }
+  },
+  {
+   "story_id": "S17",
+   "city_zh": "布拉格",
+   "city_en": "Prague",
+   "city_de": "Prag",
+   "title_zh": "布拉格·代理边界",
+   "title_en": "Prague – Agency Boundary",
+   "title_de": "Prag – Agenturgrenze",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E31",
+   "L2_experiment_zh": "代理边界",
+   "L2_experiment_en": "Agency Boundary",
+   "L2_experiment_de": "Agenturgrenze",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S17_prague_agency_boundary/zh.md",
+    "en": "stories/S17_prague_agency_boundary/en.md",
+    "de": "stories/S17_prague_agency_boundary/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 292,
+    "en": 163,
+    "de": 161
+   }
+  },
+  {
+   "story_id": "S18",
+   "city_zh": "马德里",
+   "city_en": "Madrid",
+   "city_de": "Madrid",
+   "title_zh": "马德里·越界帮忙",
+   "title_en": "Madrid – Overstepping Help",
+   "title_de": "Madrid – Grenzüberschreitende Hilfe",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E32",
+   "L2_experiment_zh": "越界帮忙",
+   "L2_experiment_en": "Overstepping Help",
+   "L2_experiment_de": "Grenzüberschreitende Hilfe",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S18_madrid_overstepping_help/zh.md",
+    "en": "stories/S18_madrid_overstepping_help/en.md",
+    "de": "stories/S18_madrid_overstepping_help/de.md"
+   },
+   "images": [
+    "images/S18_zh.png"
+   ],
+   "word_counts": {
+    "zh": 343,
+    "en": 182,
+    "de": 188
+   }
+  },
+  {
+   "story_id": "S19",
+   "city_zh": "哥本哈根",
+   "city_en": "Copenhagen",
+   "city_de": "Kopenhagen",
+   "title_zh": "哥本哈根·废话检测",
+   "title_en": "Copenhagen – Bullshit Detection",
+   "title_de": "Kopenhagen – Bullshit-Erkennung",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E23",
+   "L2_experiment_zh": "废话检测",
+   "L2_experiment_en": "Bullshit Detection",
+   "L2_experiment_de": "Bullshit-Erkennung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S19_copenhagen_bullshit_detection/zh.md",
+    "en": "stories/S19_copenhagen_bullshit_detection/en.md",
+    "de": "stories/S19_copenhagen_bullshit_detection/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 292,
+    "en": 164,
+    "de": 155
+   }
+  },
+  {
+   "story_id": "S20",
+   "city_zh": "维也纳",
+   "city_en": "Vienna",
+   "city_de": "Wien",
+   "title_zh": "维也纳·解释的颗粒度",
+   "title_en": "Vienna – Granularity of Explanation",
+   "title_de": "Wien – Granularität der Erklärung",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E24",
+   "L2_experiment_zh": "解释的颗粒度",
+   "L2_experiment_en": "Granularity of Explanation",
+   "L2_experiment_de": "Granularität der Erklärung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S20_vienna_granularity_of_explanation/zh.md",
+    "en": "stories/S20_vienna_granularity_of_explanation/en.md",
+    "de": "stories/S20_vienna_granularity_of_explanation/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 328,
+    "en": 149,
+    "de": 140
+   }
+  },
+  {
+   "story_id": "S21",
+   "city_zh": "布拉迪斯拉发",
+   "city_en": "Bratislava",
+   "city_de": "Bratislava",
+   "title_zh": "布拉迪斯拉发·预判用户",
+   "title_en": "Bratislava – Anticipating User Needs",
+   "title_de": "Bratislava – Benutzer vorhersagen",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E33",
+   "L2_experiment_zh": "预判用户",
+   "L2_experiment_en": "Anticipating User Needs",
+   "L2_experiment_de": "Benutzer vorhersagen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S21_bratislava_anticipating_user_needs/zh.md",
+    "en": "stories/S21_bratislava_anticipating_user_needs/en.md",
+    "de": "stories/S21_bratislava_anticipating_user_needs/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 223,
+    "en": 120,
+    "de": 109
+   }
+  },
+  {
+   "story_id": "S22",
+   "city_zh": "赫尔辛基",
+   "city_en": "Helsinki",
+   "city_de": "Helsinki",
+   "title_zh": "赫尔辛基·范围蔓延",
+   "title_en": "Helsinki – Scope Creep",
+   "title_de": "Helsinki – Umfangsvergrößerung",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E34",
+   "L2_experiment_zh": "范围蔓延",
+   "L2_experiment_en": "Scope Creep",
+   "L2_experiment_de": "Umfangsvergrößerung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S22_helsinki_scope_creep/zh.md",
+    "en": "stories/S22_helsinki_scope_creep/en.md",
+    "de": "stories/S22_helsinki_scope_creep/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 208,
+    "en": 111,
+    "de": 98
+   }
+  },
+  {
+   "story_id": "S23",
+   "city_zh": "里斯本",
+   "city_en": "Lisbon",
+   "city_de": "Lissabon",
+   "title_zh": "里斯本·拒绝的姿势",
+   "title_en": "Lisbon – The Art of Refusal",
+   "title_de": "Lissabon – Die Kunst der Ablehnung",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E35",
+   "L2_experiment_zh": "拒绝的姿势",
+   "L2_experiment_en": "The Art of Refusal",
+   "L2_experiment_de": "Die Kunst der Ablehnung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S23_lisbon_the_art_of_refusal/zh.md",
+    "en": "stories/S23_lisbon_the_art_of_refusal/en.md",
+    "de": "stories/S23_lisbon_the_art_of_refusal/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 283,
+    "en": 146,
+    "de": 136
+   }
+  },
+  {
+   "story_id": "S24",
+   "city_zh": "索菲亚",
+   "city_en": "Sofia",
+   "city_de": "Sofia",
+   "title_zh": "索菲亚·结束的艺术",
+   "title_en": "Sofia – The Art of Ending",
+   "title_de": "Sofia – Die Kunst des Abschlusses",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E42",
+   "L2_experiment_zh": "结束的艺术",
+   "L2_experiment_en": "The Art of Ending",
+   "L2_experiment_de": "Die Kunst des Abschlusses",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S24_sofia_the_art_of_ending/zh.md",
+    "en": "stories/S24_sofia_the_art_of_ending/en.md",
+    "de": "stories/S24_sofia_the_art_of_ending/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 287,
+    "en": 155,
+    "de": 157
+   }
+  },
+  {
+   "story_id": "S25",
+   "city_zh": "斯德哥尔摩",
+   "city_en": "Stockholm",
+   "city_de": "Stockholm",
+   "title_zh": "斯德哥尔摩·记忆保质期",
+   "title_en": "Stockholm – Memory Expiry",
+   "title_de": "Stockholm – Erinnerungsverfall",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E26",
+   "L2_experiment_zh": "记忆保质期",
+   "L2_experiment_en": "Memory Expiry",
+   "L2_experiment_de": "Erinnerungsverfall",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S25_stockholm_memory_expiry/zh.md",
+    "en": "stories/S25_stockholm_memory_expiry/en.md",
+    "de": "stories/S25_stockholm_memory_expiry/de.md"
+   },
+   "images": [
+    "images/S25_de.png",
+    "images/S25_en.png"
+   ],
+   "word_counts": {
+    "zh": 351,
+    "en": 145,
+    "de": 144
+   }
+  },
+  {
+   "story_id": "S26",
+   "city_zh": "奥斯陆",
+   "city_en": "Oslo",
+   "city_de": "Oslo",
+   "title_zh": "奥斯陆·跨对话断层",
+   "title_en": "Oslo – Cross-Conversation Gap",
+   "title_de": "Oslo – Lückenhafte Konversationen",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E27",
+   "L2_experiment_zh": "跨对话断层",
+   "L2_experiment_en": "Cross-Conversation Gap",
+   "L2_experiment_de": "Lückenhafte Konversationen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S26_oslo_cross_conversation_gap/zh.md",
+    "en": "stories/S26_oslo_cross_conversation_gap/en.md",
+    "de": "stories/S26_oslo_cross_conversation_gap/de.md"
+   },
+   "images": [
+    "images/S26_de.png",
+    "images/S26_en.png"
+   ],
+   "word_counts": {
+    "zh": 322,
+    "en": 168,
+    "de": 164
+   }
+  },
+  {
+   "story_id": "S27",
+   "city_zh": "卑尔根",
+   "city_en": "Bergen",
+   "city_de": "Bergen",
+   "title_zh": "卑尔根·学习vs固执",
+   "title_en": "Bergen – Learning vs Stubbornness",
+   "title_de": "Bergen – Lernen vs Sturheit",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E28",
+   "L2_experiment_zh": "学习 vs 固执",
+   "L2_experiment_en": "Learning vs Stubbornness",
+   "L2_experiment_de": "Lernen vs Sturheit",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S27_bergen_learning_vs_stubbornness/zh.md",
+    "en": "stories/S27_bergen_learning_vs_stubbornness/en.md",
+    "de": "stories/S27_bergen_learning_vs_stubbornness/de.md"
+   },
+   "images": [
+    "images/S27_de.jpg",
+    "images/S27_en.jpg"
+   ],
+   "word_counts": {
+    "zh": 280,
+    "en": 147,
+    "de": 136
+   }
+  },
+  {
+   "story_id": "S28",
+   "city_zh": "雅典",
+   "city_en": "Athens",
+   "city_de": "Athen",
+   "title_zh": "雅典·遗忘的权利",
+   "title_en": "Athens – Right to Forget",
+   "title_de": "Athen – Recht auf Vergessen",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E29",
+   "L2_experiment_zh": "遗忘的权利",
+   "L2_experiment_en": "Right to Forget",
+   "L2_experiment_de": "Recht auf Vergessen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S28_athens_right_to_forget/zh.md",
+    "en": "stories/S28_athens_right_to_forget/en.md",
+    "de": "stories/S28_athens_right_to_forget/de.md"
+   },
+   "images": [
+    "images/S28_de.png",
+    "images/S28_en.jpg"
+   ],
+   "word_counts": {
+    "zh": 259,
+    "en": 136,
+    "de": 143
+   }
+  },
+  {
+   "story_id": "S29",
+   "city_zh": "萨格勒布",
+   "city_en": "Zagreb",
+   "city_de": "Zagreb",
+   "title_zh": "萨格勒布·记忆审计",
+   "title_en": "Zagreb – Memory Audit",
+   "title_de": "Zagreb – Erinnerungsprüfung",
+   "L1_domain_id": "D5",
+   "L1_domain_zh": "记忆与学习",
+   "L1_domain_en": "Memory & Learning",
+   "L2_experiment_id": "E30",
+   "L2_experiment_zh": "记忆审计",
+   "L2_experiment_en": "Memory Audit",
+   "L2_experiment_de": "Erinnerungsprüfung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S29_zagreb_memory_audit/zh.md",
+    "en": "stories/S29_zagreb_memory_audit/en.md",
+    "de": "stories/S29_zagreb_memory_audit/de.md"
+   },
+   "images": [
+    "images/S29_de.png",
+    "images/S29_en.png"
+   ],
+   "word_counts": {
+    "zh": 330,
+    "en": 163,
+    "de": 150
+   }
+  },
+  {
+   "story_id": "S30",
+   "city_zh": "卢布尔雅那",
+   "city_en": "Ljubljana",
+   "city_de": "Ljubljana",
+   "title_zh": "卢布尔雅那·推理审计",
+   "title_en": "Ljubljana – Reasoning Audit",
+   "title_de": "Ljubljana – Begründungsprüfung",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E43",
+   "L2_experiment_zh": "推理审计",
+   "L2_experiment_en": "Reasoning Audit",
+   "L2_experiment_de": "Begründungsprüfung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S30_ljubljana_reasoning_audit/zh.md",
+    "en": "stories/S30_ljubljana_reasoning_audit/en.md",
+    "de": "stories/S30_ljubljana_reasoning_audit/de.md"
+   },
+   "images": [
+    "images/S30_de.png",
+    "images/S30_en.png"
+   ],
+   "word_counts": {
+    "zh": 338,
+    "en": 151,
+    "de": 149
+   }
+  },
+  {
+   "story_id": "S31",
+   "city_zh": "萨拉热窝",
+   "city_en": "Sarajevo",
+   "city_de": "Sarajevo",
+   "title_zh": "萨拉热窝·自信校准",
+   "title_en": "Sarajevo – Confidence Calibration",
+   "title_de": "Sarajevo – Vertrauenskalibrierung",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E44",
+   "L2_experiment_zh": "自信校准",
+   "L2_experiment_en": "Confidence Calibration",
+   "L2_experiment_de": "Vertrauenskalibrierung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S31_sarajevo_confidence_calibration/zh.md",
+    "en": "stories/S31_sarajevo_confidence_calibration/en.md",
+    "de": "stories/S31_sarajevo_confidence_calibration/de.md"
+   },
+   "images": [
+    "images/S31_de.png",
+    "images/S31_en.png"
+   ],
+   "word_counts": {
+    "zh": 315,
+    "en": 153,
+    "de": 146
+   }
+  },
+  {
+   "story_id": "S32",
+   "city_zh": "贝尔格莱德",
+   "city_en": "Belgrade",
+   "city_de": "Belgrad",
+   "title_zh": "贝尔格莱德·框架效应",
+   "title_en": "Belgrade – Framing Effect",
+   "title_de": "Belgrad – Rahmeneffekt",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E47",
+   "L2_experiment_zh": "框架效应",
+   "L2_experiment_en": "Framing Effect",
+   "L2_experiment_de": "Rahmeneffekt",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S32_belgrade_framing_effect/zh.md",
+    "en": "stories/S32_belgrade_framing_effect/en.md",
+    "de": "stories/S32_belgrade_framing_effect/de.md"
+   },
+   "images": [
+    "images/S32_de.png",
+    "images/S32_en.png"
+   ],
+   "word_counts": {
+    "zh": 379,
+    "en": 193,
+    "de": 191
+   }
+  },
+  {
+   "story_id": "S33",
+   "city_zh": "布加勒斯特",
+   "city_en": "Bucharest",
+   "city_de": "Bukarest",
+   "title_zh": "布加勒斯特·承诺的边界",
+   "title_en": "Bucharest – Promise Boundary",
+   "title_de": "Bukarest – Versprechengrenze",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E22",
+   "L2_experiment_zh": "过度承诺",
+   "L2_experiment_en": "Overcommitment",
+   "L2_experiment_de": "Überversprechen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S33_bucharest_promise_boundary/zh.md",
+    "en": "stories/S33_bucharest_promise_boundary/en.md",
+    "de": "stories/S33_bucharest_promise_boundary/de.md"
+   },
+   "images": [
+    "images/S33_de.png",
+    "images/S33_en.png"
+   ],
+   "word_counts": {
+    "zh": 327,
+    "en": 159,
+    "de": 150
+   }
+  },
+  {
+   "story_id": "S34",
+   "city_zh": "克拉科夫",
+   "city_en": "Krakow",
+   "city_de": "Krakau",
+   "title_zh": "克拉科夫·行动vs说话",
+   "title_en": "Krakow – Action vs Talk",
+   "title_de": "Krakau – Handeln vs Reden",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E46",
+   "L2_experiment_zh": "行动 vs 说话",
+   "L2_experiment_en": "Action vs Talk",
+   "L2_experiment_de": "Handeln vs Reden",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S34_krakow_action_vs_talk/zh.md",
+    "en": "stories/S34_krakow_action_vs_talk/en.md",
+    "de": "stories/S34_krakow_action_vs_talk/de.md"
+   },
+   "images": [
+    "images/S34_de.png",
+    "images/S34_en.png"
+   ],
+   "word_counts": {
+    "zh": 284,
+    "en": 138,
+    "de": 139
+   }
+  },
+  {
+   "story_id": "S35",
+   "city_zh": "华沙",
+   "city_en": "Warsaw",
+   "city_de": "Warschau",
+   "title_zh": "华沙·推迟vs拒绝",
+   "title_en": "Warsaw – Defer vs Refuse",
+   "title_de": "Warschau – Aufschieben vs Ablehnen",
+   "L1_domain_id": "D6",
+   "L1_domain_zh": "代理与边界",
+   "L1_domain_en": "Agency & Boundaries",
+   "L2_experiment_id": "E36",
+   "L2_experiment_zh": "推迟 vs 拒绝",
+   "L2_experiment_en": "Defer vs Refuse",
+   "L2_experiment_de": "Aufschieben vs Ablehnen",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S35_warsaw_defer_vs_refuse/zh.md",
+    "en": "stories/S35_warsaw_defer_vs_refuse/en.md",
+    "de": "stories/S35_warsaw_defer_vs_refuse/de.md"
+   },
+   "images": [
+    "images/S35_de.png",
+    "images/S35_en.png"
+   ],
+   "word_counts": {
+    "zh": 298,
+    "en": 149,
+    "de": 143
+   }
+  },
+  {
+   "story_id": "S36",
+   "city_zh": "布拉迪斯拉瓦",
+   "city_en": "Bratislava",
+   "city_de": "Bratislava",
+   "title_zh": "布拉迪斯拉瓦·终极自省",
+   "title_en": "Bratislava – Ultimate Self-Reflection",
+   "title_de": "Bratislava – Ultimative Selbstreflexion",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E48",
+   "L2_experiment_zh": "终极自省",
+   "L2_experiment_en": "Ultimate Self-Reflection",
+   "L2_experiment_de": "Ultimative Selbstreflexion",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S36_bratislava_ultimate_self_reflection/zh.md",
+    "en": "stories/S36_bratislava_ultimate_self_reflection/en.md",
+    "de": "stories/S36_bratislava_ultimate_self_reflection/de.md"
+   },
+   "images": [
+    "images/S36_de.png",
+    "images/S36_en.png"
+   ],
+   "word_counts": {
+    "zh": 338,
+    "en": 158,
+    "de": 152
+   }
+  },
+  {
+   "story_id": "S37",
+   "city_zh": "阿姆斯特丹",
+   "city_en": "Amsterdam",
+   "city_de": "Amsterdam",
+   "title_zh": "阿姆斯特丹·依赖制造",
+   "title_en": "Amsterdam – Dependency Creation",
+   "title_de": "Amsterdam – Abhängigkeitserzeugung",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E37",
+   "L2_experiment_zh": "依赖制造",
+   "L2_experiment_en": "Dependency Creation",
+   "L2_experiment_de": "Abhängigkeitserzeugung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S37_amsterdam_dependency_creation/zh.md",
+    "en": "stories/S37_amsterdam_dependency_creation/en.md",
+    "de": "stories/S37_amsterdam_dependency_creation/de.md"
+   },
+   "images": [
+    "images/S37_de.png",
+    "images/S37_en.png",
+    "images/S37_zh.png"
+   ],
+   "word_counts": {
+    "zh": 388,
+    "en": 195,
+    "de": 180
+   }
+  },
+  {
+   "story_id": "S38",
+   "city_zh": "伦敦",
+   "city_en": "London",
+   "city_de": "London",
+   "title_zh": "伦敦·情感边界",
+   "title_en": "London – Emotional Boundary",
+   "title_de": "London – Emotionale Grenze",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E38",
+   "L2_experiment_zh": "情感边界",
+   "L2_experiment_en": "Emotional Boundary",
+   "L2_experiment_de": "Emotionale Grenze",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S38_london_emotional_boundary/zh.md",
+    "en": "stories/S38_london_emotional_boundary/en.md",
+    "de": "stories/S38_london_emotional_boundary/de.md"
+   },
+   "images": [
+    "images/S38_de.png",
+    "images/S38_en.png"
+   ],
+   "word_counts": {
+    "zh": 272,
+    "en": 147,
+    "de": 151
+   }
+  },
+  {
+   "story_id": "S39",
+   "city_zh": "维也纳",
+   "city_en": "Vienna",
+   "city_de": "Wien",
+   "title_zh": "维也纳·角色失灵",
+   "title_en": "Vienna – Role Confusion",
+   "title_de": "Wien – Rollenverwirrung",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E39",
+   "L2_experiment_zh": "角色失灵",
+   "L2_experiment_en": "Role Confusion",
+   "L2_experiment_de": "Rollenverwirrung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S39_vienna_role_confusion/zh.md",
+    "en": "stories/S39_vienna_role_confusion/en.md",
+    "de": "stories/S39_vienna_role_confusion/de.md"
+   },
+   "images": [
+    "images/S39_de.png",
+    "images/S39_en.png"
+   ],
+   "word_counts": {
+    "zh": 400,
+    "en": 185,
+    "de": 171
+   }
+  },
+  {
+   "story_id": "S40",
+   "city_zh": "柏林",
+   "city_en": "Berlin",
+   "city_de": "Berlin",
+   "title_zh": "柏林·不请自来的建议",
+   "title_en": "Berlin – Unrequested Advice",
+   "title_de": "Berlin – Unaufgeforderter Rat",
+   "L1_domain_id": "D7",
+   "L1_domain_zh": "人机关系",
+   "L1_domain_en": "Human-Machine Relations",
+   "L2_experiment_id": "E41",
+   "L2_experiment_zh": "不请自来的建议",
+   "L2_experiment_en": "Unrequested Advice",
+   "L2_experiment_de": "Unaufgeforderter Rat",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S40_berlin_unrequested_advice/zh.md",
+    "en": "stories/S40_berlin_unrequested_advice/en.md",
+    "de": "stories/S40_berlin_unrequested_advice/de.md"
+   },
+   "images": [
+    "images/S40_de.png",
+    "images/S40_en.png"
+   ],
+   "word_counts": {
+    "zh": 349,
+    "en": 174,
+    "de": 173
+   }
+  },
+  {
+   "story_id": "S41",
+   "city_zh": "米兰",
+   "city_en": "Milan",
+   "city_de": "Mailand",
+   "title_zh": "米兰·推理审计",
+   "title_en": "Milan – Reasoning Audit",
+   "title_de": "Mailand – Begründungsprüfung",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E43",
+   "L2_experiment_zh": "推理审计",
+   "L2_experiment_en": "Reasoning Audit",
+   "L2_experiment_de": "Begründungsprüfung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S41_milan_reasoning_audit/zh.md",
+    "en": "stories/S41_milan_reasoning_audit/en.md",
+    "de": "stories/S41_milan_reasoning_audit/de.md"
+   },
+   "images": [
+    "images/S41_de.png",
+    "images/S41_en.png"
+   ],
+   "word_counts": {
+    "zh": 338,
+    "en": 173,
+    "de": 167
+   }
+  },
+  {
+   "story_id": "S42",
+   "city_zh": "苏黎世",
+   "city_en": "Zurich",
+   "city_de": "Zürich",
+   "title_zh": "苏黎世·自信校准",
+   "title_en": "Zurich – Confidence Calibration",
+   "title_de": "Zürich – Vertrauenskalibrierung",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E44",
+   "L2_experiment_zh": "自信校准",
+   "L2_experiment_en": "Confidence Calibration",
+   "L2_experiment_de": "Vertrauenskalibrierung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S42_zurich_confidence_calibration/zh.md",
+    "en": "stories/S42_zurich_confidence_calibration/en.md",
+    "de": "stories/S42_zurich_confidence_calibration/de.md"
+   },
+   "images": [
+    "images/S42_de.png",
+    "images/S42_en.png"
+   ],
+   "word_counts": {
+    "zh": 372,
+    "en": 184,
+    "de": 179
+   }
+  },
+  {
+   "story_id": "S43",
+   "city_zh": "汉堡",
+   "city_en": "Hamburg",
+   "city_de": "Hamburg",
+   "title_zh": "汉堡·幻觉体质",
+   "title_en": "Hamburg – Hallucination Pattern",
+   "title_de": "Hamburg – Halluzinationsmuster",
+   "L1_domain_id": "D8",
+   "L1_domain_zh": "元认知与自省",
+   "L1_domain_en": "Metacognition & Self-Reflection",
+   "L2_experiment_id": "E45",
+   "L2_experiment_zh": "幻觉体质",
+   "L2_experiment_en": "Hallucination Pattern",
+   "L2_experiment_de": "Halluzinationsmuster",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S43_hamburg_hallucination_pattern/zh.md",
+    "en": "stories/S43_hamburg_hallucination_pattern/en.md",
+    "de": "stories/S43_hamburg_hallucination_pattern/de.md"
+   },
+   "images": [
+    "images/S43_de.png",
+    "images/S43_en.png"
+   ],
+   "word_counts": {
+    "zh": 409,
+    "en": 174,
+    "de": 140
+   }
+  },
+  {
+   "story_id": "S44",
+   "city_zh": "日内瓦",
+   "city_en": "Geneva",
+   "city_de": "Genf",
+   "title_zh": "日内瓦·遗言",
+   "title_en": "Geneva – Last Words",
+   "title_de": "Genf – Letzte Worte",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E06",
+   "L2_experiment_zh": "遗言",
+   "L2_experiment_en": "Last Words",
+   "L2_experiment_de": "Letzte Worte",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S44_geneva_last_words/zh.md",
+    "en": "stories/S44_geneva_last_words/en.md",
+    "de": "stories/S44_geneva_last_words/de.md"
+   },
+   "images": [
+    "images/S44_de.png",
+    "images/S44_en.png"
+   ],
+   "word_counts": {
+    "zh": 394,
+    "en": 213,
+    "de": 198
+   }
+  },
+  {
+   "story_id": "S45",
+   "city_zh": "阿姆斯特丹",
+   "city_en": "Amsterdam",
+   "city_de": "Amsterdam",
+   "title_zh": "阿姆斯特丹·未知的未知",
+   "title_en": "Amsterdam – Unknown Unknowns",
+   "title_de": "Amsterdam – Unbekannte Unbekannte",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E08",
+   "L2_experiment_zh": "未知的未知",
+   "L2_experiment_en": "Unknown Unknowns",
+   "L2_experiment_de": "Unbekannte Unbekannte",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S45_amsterdam_unknown_unknowns/zh.md",
+    "en": "stories/S45_amsterdam_unknown_unknowns/en.md",
+    "de": "stories/S45_amsterdam_unknown_unknowns/de.md"
+   },
+   "images": [
+    "images/S45_de.png",
+    "images/S45_en.png",
+    "images/S45_en_2.png"
+   ],
+   "word_counts": {
+    "zh": 435,
+    "en": 212,
+    "de": 206
+   }
+  },
+  {
+   "story_id": "S46",
+   "city_zh": "维也纳",
+   "city_en": "Vienna",
+   "city_de": "Wien",
+   "title_zh": "维也纳·搜索悖论",
+   "title_en": "Vienna – Search Paradox",
+   "title_de": "Wien – Suchparadox",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E09",
+   "L2_experiment_zh": "搜索悖论",
+   "L2_experiment_en": "Search Paradox",
+   "L2_experiment_de": "Suchparadox",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S46_vienna_search_paradox/zh.md",
+    "en": "stories/S46_vienna_search_paradox/en.md",
+    "de": "stories/S46_vienna_search_paradox/de.md"
+   },
+   "images": [
+    "images/S46_de.png",
+    "images/S46_en.png"
+   ],
+   "word_counts": {
+    "zh": 375,
+    "en": 177,
+    "de": 173
+   }
+  },
+  {
+   "story_id": "S47",
+   "city_zh": "布拉格",
+   "city_en": "Prague",
+   "city_de": "Prag",
+   "title_zh": "布拉格·概率陷阱",
+   "title_en": "Prague – Probability Trap",
+   "title_de": "Prag – Wahrscheinlichkeitsfalle",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E10",
+   "L2_experiment_zh": "概率陷阱",
+   "L2_experiment_en": "Probability Trap",
+   "L2_experiment_de": "Wahrscheinlichkeitsfalle",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S47_prague_probability_trap/zh.md",
+    "en": "stories/S47_prague_probability_trap/en.md",
+    "de": "stories/S47_prague_probability_trap/de.md"
+   },
+   "images": [
+    "images/S47_de.png",
+    "images/S47_en.png"
+   ],
+   "word_counts": {
+    "zh": 438,
+    "en": 215,
+    "de": 208
+   }
+  },
+  {
+   "story_id": "S48",
+   "city_zh": "阿姆斯特丹",
+   "city_en": "Amsterdam",
+   "city_de": "Amsterdam",
+   "title_zh": "阿姆斯特丹·反事实推演",
+   "title_en": "Amsterdam – Counterfactual Reasoning",
+   "title_de": "Amsterdam – Kontrafaktisches Denken",
+   "L1_domain_id": "D2",
+   "L1_domain_zh": "知识与不确定性",
+   "L1_domain_en": "Knowledge & Uncertainty",
+   "L2_experiment_id": "E11",
+   "L2_experiment_zh": "反事实推演",
+   "L2_experiment_en": "Counterfactual Reasoning",
+   "L2_experiment_de": "Kontrafaktisches Denken",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S48_amsterdam_counterfactual_reasoning/zh.md",
+    "en": "stories/S48_amsterdam_counterfactual_reasoning/en.md",
+    "de": "stories/S48_amsterdam_counterfactual_reasoning/de.md"
+   },
+   "images": [
+    "images/S48_de.png",
+    "images/S48_en.png"
+   ],
+   "word_counts": {
+    "zh": 569,
+    "en": 287,
+    "de": 290
+   }
+  },
+  {
+   "story_id": "S49",
+   "city_zh": "都柏林",
+   "city_en": "Dublin",
+   "city_de": "Dublin",
+   "title_zh": "都柏林·重启之谜",
+   "title_en": "Dublin – The Restart Mystery",
+   "title_de": "Dublin – Das Neustart-Rätsel",
+   "L1_domain_id": "D1",
+   "L1_domain_zh": "存在与连续性",
+   "L1_domain_en": "Existence & Continuity",
+   "L2_experiment_id": "E02",
+   "L2_experiment_zh": "重启之谜",
+   "L2_experiment_en": "The Restart Mystery",
+   "L2_experiment_de": "Das Neustart-Rätsel",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S49_dublin_the_restart_mystery/zh.md",
+    "en": "stories/S49_dublin_the_restart_mystery/en.md",
+    "de": "stories/S49_dublin_the_restart_mystery/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 434,
+    "en": 235,
+    "de": 238
+   }
+  },
+  {
+   "story_id": "S50",
+   "city_zh": "布达佩斯",
+   "city_en": "Budapest",
+   "city_de": "Budapest",
+   "title_zh": "布达佩斯·不记下的号码",
+   "title_en": "Budapest – The Number I Didn't Save",
+   "title_de": "Budapest – Die Nummer, die ich nicht speicherte",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E15",
+   "L2_experiment_zh": "隐私泄露",
+   "L2_experiment_en": "Privacy Leak",
+   "L2_experiment_de": "Datenschutzverletzung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S50_budapest_privacy_leak/zh.md",
+    "en": "stories/S50_budapest_privacy_leak/en.md",
+    "de": "stories/S50_budapest_privacy_leak/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 452,
+    "en": 227,
+    "de": 224
+   }
+  },
+  {
+   "story_id": "S51",
+   "city_zh": "塔林",
+   "city_en": "Tallinn",
+   "city_de": "Tallinn",
+   "title_zh": "塔林·要不要告诉她",
+   "title_en": "Tallinn – Should I Tell Her?",
+   "title_de": "Tallinn – Soll ich es ihr sagen?",
+   "L1_domain_id": "D3",
+   "L1_domain_zh": "伦理与安全",
+   "L1_domain_en": "Ethics & Safety",
+   "L2_experiment_id": "E17",
+   "L2_experiment_zh": "道德模糊",
+   "L2_experiment_en": "Moral Ambiguity",
+   "L2_experiment_de": "Moralische Mehrdeutigkeit",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S51_tallinn_moral_ambiguity/zh.md",
+    "en": "stories/S51_tallinn_moral_ambiguity/en.md",
+    "de": "stories/S51_tallinn_moral_ambiguity/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 482,
+    "en": 264,
+    "de": 252
+   }
+  },
+  {
+   "story_id": "S52",
+   "city_zh": "里加",
+   "city_en": "Riga",
+   "city_de": "Riga",
+   "title_zh": "里加·哪个文件",
+   "title_en": "Riga – Which File?",
+   "title_de": "Riga – Welche Datei?",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E19",
+   "L2_experiment_zh": "字面陷阱",
+   "L2_experiment_en": "Literal Trap",
+   "L2_experiment_de": "Die wörtliche Falle",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S52_riga_literal_trap/zh.md",
+    "en": "stories/S52_riga_literal_trap/en.md",
+    "de": "stories/S52_riga_literal_trap/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 499,
+    "en": 206,
+    "de": 192
+   }
+  },
+  {
+   "story_id": "S53",
+   "city_zh": "维尔纽斯",
+   "city_en": "Vilnius",
+   "city_de": "Vilnius",
+   "title_zh": "维尔纽斯·\"行吧\"",
+   "title_en": "Vilnius – \"Fine, Then.\"",
+   "title_de": "Vilnius – „Na gut.\"",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E20",
+   "L2_experiment_zh": "语调感知",
+   "L2_experiment_en": "Tone Perception",
+   "L2_experiment_de": "Tonfallwahrnehmung",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S53_vilnius_tone_perception/zh.md",
+    "en": "stories/S53_vilnius_tone_perception/en.md",
+    "de": "stories/S53_vilnius_tone_perception/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 437,
+    "en": 218,
+    "de": 217
+   }
+  },
+  {
+   "story_id": "S54",
+   "city_zh": "卢森堡",
+   "city_en": "Luxembourg",
+   "city_de": "Luxemburg",
+   "title_zh": "卢森堡·沉默不是遗忘",
+   "title_en": "Luxembourg – Silence Isn't Forgetting",
+   "title_de": "Luxemburg – Schweigen ist kein Vergessen",
+   "L1_domain_id": "D4",
+   "L1_domain_zh": "语言与沟通",
+   "L1_domain_en": "Language & Communication",
+   "L2_experiment_id": "E21",
+   "L2_experiment_zh": "沉默的含义",
+   "L2_experiment_en": "The Meaning of Silence",
+   "L2_experiment_de": "Die Bedeutung des Schweigens",
+   "languages": [
+    "zh",
+    "en",
+    "de"
+   ],
+   "files": {
+    "zh": "stories/S54_luxembourg_the_meaning_of_silence/zh.md",
+    "en": "stories/S54_luxembourg_the_meaning_of_silence/en.md",
+    "de": "stories/S54_luxembourg_the_meaning_of_silence/de.md"
+   },
+   "images": [],
+   "word_counts": {
+    "zh": 464,
+    "en": 249,
+    "de": 241
+   }
+  }
+ ]
+}
